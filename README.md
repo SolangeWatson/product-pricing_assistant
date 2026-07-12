@@ -1,0 +1,1 @@
+Product Pricing Assistant, based on the assignment you're currently viewing in your tab. I’ll craft one that looks clean, professional, and exactly like something your professor expects in a GitHub repo.
